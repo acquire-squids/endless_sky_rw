@@ -11,7 +11,7 @@ all         = { level  = "deny", priority = -1 }
 unwrap_used = "deny"
 
 [profile.release]
-lto = true
+lto = "thin"
 
 [dependencies]
 reporting = { path = "./reporting" }
